@@ -4,6 +4,7 @@ A lightweight, single-page holding site for GitHub Pages. No frameworks, forms, 
 
 ## Files to upload
 
+
 ```text
 aadhavashishkumar.vip/
 ├── index.html
