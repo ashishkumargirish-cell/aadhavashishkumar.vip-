@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#082f3d">
+  <title>Aadhav Ashish Kumar | Coming Soon in 2027</title>
+  <meta name="description" content="Something great is coming in 2027. The future personal website of Aadhav Ashish Kumar.">
+  <link rel="canonical" href="https://aadhavashishkumar.vip/">
+
+  <!-- Social sharing preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://aadhavashishkumar.vip/">
+  <meta property="og:title" content="Aadhav Ashish Kumar | Coming Soon in 2027">
+  <meta property="og:description" content="Something great is coming in 2027">
+  <meta property="og:image" content="https://aadhavashishkumar.vip/images/aadhav.jpg">
+  <meta property="og:image:alt" content="Portrait of Aadhav Ashish Kumar">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Aadhav Ashish Kumar | Coming Soon in 2027">
+  <meta name="twitter:description" content="Something great is coming in 2027">
+  <meta name="twitter:image" content="https://aadhavashishkumar.vip/images/aadhav.jpg">
+
+  <style>
+    :root {
+      color-scheme: dark;
+      --ink: #f4fbf8;
+      --muted: #d0e3df;
+      --glass: rgba(7, 29, 40, .54);
+      --glass-border: rgba(225, 255, 245, .22);
+      --mint: #b9f4d9;
+      --gold: #f5d58b;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { min-height: 100%; }
+
+    body {
+      min-height: 100vh;
+      min-height: 100svh;
+      margin: 0;
+      padding: 28px 18px;
+      display: grid;
+      place-items: center;
+      overflow-x: hidden;
+      position: relative;
+      isolation: isolate;
+      color: var(--ink);
+      background: linear-gradient(125deg, #062b46 0%, #075365 42%, #176b50 76%, #103d39 100%);
+      background-size: 240% 240%;
+      animation: gradient-drift 24s ease-in-out infinite alternate;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      pointer-events: none;
+      opacity: .23;
+      background:
+        radial-gradient(ellipse at 15% 18%, rgba(113, 207, 211, .36), transparent 32%),
+        radial-gradient(ellipse at 86% 78%, rgba(132, 220, 151, .3), transparent 34%),
+        radial-gradient(ellipse at 50% 110%, rgba(6, 27, 48, .5), transparent 45%);
+    }
+
+    .ambient {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      overflow: hidden;
+      pointer-events: none;
+      user-select: none;
+    }
+
+    .float {
+      position: absolute;
+      display: block;
+      opacity: .2;
+      filter: drop-shadow(0 5px 10px rgba(0,0,0,.12));
+      animation: float-drift 15s ease-in-out infinite;
+    }
+
+    .leaf { font-size: clamp(25px, 4vw, 42px); }
+    .leaf.one { top: 12%; left: 8%; animation-delay: -2s; transform: rotate(-25deg); }
+    .leaf.two { right: 9%; bottom: 16%; animation-delay: -8s; transform: rotate(35deg); }
+    .leaf.three { top: 69%; left: 13%; font-size: 28px; animation-delay: -5s; }
+    .football { top: 17%; right: 13%; font-size: 36px; animation-delay: -4s; }
+    .cricket { bottom: 20%; right: 18%; font-size: 27px; animation-delay: -10s; }
+    .star { color: #fff5ce; font-size: 19px; }
+    .star.one { top: 30%; left: 19%; animation-delay: -3s; }
+    .star.two { top: 73%; right: 12%; animation-delay: -7s; }
+    .star.three { top: 10%; right: 36%; font-size: 13px; animation-delay: -11s; }
+
+    .page {
+      width: min(100%, 650px);
+      margin: auto;
+      text-align: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .glass-card {
+      padding: clamp(28px, 6vw, 52px) clamp(20px, 6vw, 54px) 28px;
+      border: 1px solid var(--glass-border);
+      border-radius: 30px;
+      background: linear-gradient(145deg, rgba(9, 42, 53, .68), var(--glass));
+      box-shadow: 0 28px 90px rgba(0, 17, 28, .3), inset 0 1px 0 rgba(255,255,255,.12);
+      -webkit-backdrop-filter: blur(20px);
+      backdrop-filter: blur(20px);
+    }
+
+    .portrait-wrap {
+      width: 132px;
+      height: 132px;
+      margin: 0 auto 20px;
+      padding: 5px;
+      border-radius: 50%;
+      position: relative;
+      background: linear-gradient(135deg, #c8f6dd, #7dd7d1 48%, #f4d48a);
+      box-shadow: 0 0 0 7px rgba(196, 247, 224, .08), 0 0 38px rgba(160, 246, 211, .32);
+    }
+
+    .portrait {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 3px solid rgba(7, 45, 55, .8);
+      background: linear-gradient(135deg, #d5eee4, #8cbfba);
+    }
+
+    .intro {
+      margin: 0 0 6px;
+      color: var(--mint);
+      font-size: .88rem;
+      font-weight: 650;
+      letter-spacing: .13em;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2rem, 7vw, 3.45rem);
+      line-height: 1.08;
+      letter-spacing: -.055em;
+      font-weight: 800;
+      text-wrap: balance;
+    }
+
+    .tagline {
+      margin: 13px auto 27px;
+      color: var(--muted);
+      font-size: clamp(.9rem, 2.5vw, 1.02rem);
+      line-height: 1.6;
+      text-wrap: balance;
+    }
+
+    .typing-line {
+      min-height: 2.1em;
+      margin: 0 auto 22px;
+      color: #fff;
+      font-size: clamp(1.15rem, 4vw, 1.55rem);
+      line-height: 1.35;
+      font-weight: 750;
+      letter-spacing: -.025em;
+    }
+
+    .typing-text {
+      display: inline;
+      border-right: 2px solid var(--gold);
+      padding-right: 4px;
+      animation: caret-blink .85s step-end infinite;
+    }
+
+    .countdown {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 9px;
+      max-width: 440px;
+      margin: 0 auto 25px;
+    }
+
+    .time-box {
+      padding: 13px 5px 11px;
+      border: 1px solid rgba(222, 255, 245, .16);
+      border-radius: 14px;
+      background: rgba(226, 255, 245, .075);
+    }
+
+    .time-value {
+      display: block;
+      font-variant-numeric: tabular-nums;
+      font-size: clamp(1.5rem, 5vw, 2rem);
+      font-weight: 800;
+      line-height: 1.1;
+      color: #fff;
+    }
+
+    .time-label {
+      display: block;
+      margin-top: 6px;
+      color: #c5e1d9;
+      font-size: .65rem;
+      font-weight: 700;
+      letter-spacing: .11em;
+      text-transform: uppercase;
+    }
+
+    .launch-message {
+      margin: 0 auto 25px;
+      color: var(--mint);
+      font-size: clamp(1rem, 3vw, 1.2rem);
+      font-weight: 750;
+    }
+
+    .teasers {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin: 0 auto 28px;
+    }
+
+    .chip {
+      padding: 9px 12px;
+      border: 1px solid rgba(221, 255, 243, .2);
+      border-radius: 999px;
+      background: rgba(227, 255, 246, .08);
+      color: #effcf5;
+      font-size: .75rem;
+      font-weight: 600;
+      opacity: 0;
+      transform: translateY(8px);
+      animation: chip-appear .7s ease forwards;
+    }
+
+    .chip:nth-child(1) { animation-delay: .45s; }
+    .chip:nth-child(2) { animation-delay: 1.05s; }
+    .chip:nth-child(3) { animation-delay: 1.65s; }
+
+    .progress-area {
+      max-width: 420px;
+      margin: 0 auto;
+      text-align: left;
+    }
+
+    .progress-label {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 9px;
+      color: #d9eee6;
+      font-size: .72rem;
+      font-weight: 650;
+      letter-spacing: .04em;
+    }
+
+    .progress-track {
+      height: 5px;
+      overflow: hidden;
+      border-radius: 99px;
+      background: rgba(234, 255, 247, .18);
+    }
+
+    .progress-fill {
+      width: 75%;
+      height: 100%;
+      border-radius: inherit;
+      background: linear-gradient(90deg, #b3f2d4, #f4d88e, #b3f2d4);
+      background-size: 200% 100%;
+      animation: shimmer 3.5s linear infinite;
+    }
+
+    footer {
+      padding: 20px 12px 0;
+      color: rgba(230, 248, 240, .75);
+      font-size: .72rem;
+      line-height: 1.6;
+    }
+
+    @keyframes gradient-drift {
+      0% { background-position: 0% 40%; }
+      100% { background-position: 100% 60%; }
+    }
+
+    @keyframes float-drift {
+      0%, 100% { translate: 0 0; rotate: 0deg; }
+      50% { translate: 8px -17px; rotate: 8deg; }
+    }
+
+    @keyframes caret-blink {
+      0%, 49% { border-color: var(--gold); }
+      50%, 100% { border-color: transparent; }
+    }
+
+    @keyframes chip-appear {
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes shimmer {
+      from { background-position: 100% 0; }
+      to { background-position: -100% 0; }
+    }
+
+    @media (max-width: 420px) {
+      body { padding: 16px 12px; }
+      .glass-card { border-radius: 24px; }
+      .portrait-wrap { width: 116px; height: 116px; }
+      .countdown { gap: 6px; }
+      .time-box { padding: 11px 3px 9px; border-radius: 11px; }
+      .time-label { font-size: .58rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+      }
+      .chip { opacity: 1; transform: none; }
+      .typing-text { border-right: 0; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="ambient" aria-hidden="true">
+    <span class="float leaf one">🍃</span>
+    <span class="float leaf two">🌿</span>
+    <span class="float leaf three">🍂</span>
+    <span class="float football">⚽</span>
+    <span class="float cricket">🏏</span>
+    <span class="float star one">✦</span>
+    <span class="float star two">✧</span>
+    <span class="float star three">✦</span>
+  </div>
+
+  <main class="page">
+    <section class="glass-card" aria-labelledby="page-title">
+      <div class="portrait-wrap">
+        <img
+          class="portrait"
+          src="images/aadhav.jpg"
+          alt="Portrait of Aadhav Ashish Kumar"
+          width="132"
+          height="132"
+          fetchpriority="high"
+        >
+      </div>
+
+      <p class="intro">Kia ora, I'm</p>
+      <h1 id="page-title">Aadhav Ashish Kumar</h1>
+      <p class="tagline">Learner. Footballer. Cricketer. Young changemaker.</p>
+
+      <h2 class="typing-line" aria-label="My website is coming in 2027">
+        <span class="typing-text" id="typing-text">My website is coming in 2027</span>
+      </h2>
+
+      <div class="countdown" id="countdown" aria-label="Countdown to launch">
+        <div class="time-box"><span class="time-value" id="days">--</span><span class="time-label">Days</span></div>
+        <div class="time-box"><span class="time-value" id="hours">--</span><span class="time-label">Hours</span></div>
+        <div class="time-box"><span class="time-value" id="minutes">--</span><span class="time-label">Minutes</span></div>
+        <div class="time-box"><span class="time-value" id="seconds">--</span><span class="time-label">Seconds</span></div>
+      </div>
+      <p class="launch-message" id="launch-message" role="status" hidden>Launching soon. Watch this space!</p>
+
+      <div class="teasers" aria-label="Coming to the website">
+        <span class="chip">Awards and achievements</span>
+        <span class="chip">Science and sustainability</span>
+        <span class="chip">Sport and adventures</span>
+      </div>
+
+      <div class="progress-area">
+        <div class="progress-label"><span>Building...</span><span>75%</span></div>
+        <div class="progress-track" role="progressbar" aria-label="Website progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="75">
+          <div class="progress-fill"></div>
+        </div>
+      </div>
+    </section>
+
+    <footer>© 2026 Aadhav Ashish Kumar. Site managed by his parents. Ngā mihi for visiting.</footer>
+  </main>
+
+  <script>
+    (() => {
+      const launchAt = new Date("2027-01-01T00:00:00+13:00").getTime();
+      const countdown = document.getElementById("countdown");
+      const launchMessage = document.getElementById("launch-message");
+      const fields = {
+        days: document.getElementById("days"),
+        hours: document.getElementById("hours"),
+        minutes: document.getElementById("minutes"),
+        seconds: document.getElementById("seconds")
+      };
+
+      function updateCountdown() {
+        const remaining = launchAt - Date.now();
+
+        if (remaining <= 0) {
+          countdown.hidden = true;
+          launchMessage.hidden = false;
+          return;
+        }
+
+        const totalSeconds = Math.floor(remaining / 1000);
+        fields.days.textContent = String(Math.floor(totalSeconds / 86400)).padStart(2, "0");
+        fields.hours.textContent = String(Math.floor((totalSeconds % 86400) / 3600)).padStart(2, "0");
+        fields.minutes.textContent = String(Math.floor((totalSeconds % 3600) / 60)).padStart(2, "0");
+        fields.seconds.textContent = String(totalSeconds % 60).padStart(2, "0");
+      }
+
+      updateCountdown();
+      window.setInterval(updateCountdown, 1000);
+
+      const typingTarget = "My website is coming in 2027";
+      const typingElement = document.getElementById("typing-text");
+      const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+      if (!reduceMotion) {
+        typingElement.textContent = "";
+        let position = 0;
+        function typeNextCharacter() {
+          if (position < typingTarget.length) {
+            typingElement.textContent += typingTarget.charAt(position);
+            position += 1;
+            window.setTimeout(typeNextCharacter, 62);
+          }
+        }
+        window.setTimeout(typeNextCharacter, 350);
+      } else {
+        typingElement.textContent = typingTarget;
+      }
+    })();
+  </script>
+</body>
+</html>
